@@ -26,8 +26,7 @@
 ```
 
 #### Registration + login + save profile
-    ```
-    //MARK: registation
+```
     func register(name: String, email: String, password: String, completion: @escaping(Result<UserData,Error>)->Void) {
         
         //1 Create user with email and password
@@ -53,16 +52,10 @@
                                 completion(.failure(e))
                             } else {
                                 let newUser = UserData(uid: signedInUser.uid, name: name, email: email)
-                                self.userStorage?.saveUser(data: newUser)
                                 
                                 //6 Save user to specific collection
                                 self.saveUser(user: newUser) { (result) in
-                                    switch result {
-                                    case .success(_):
-                                        completion(.success(newUser))
-                                    case .failure(let error):
-                                        completion(.failure(error))
-                                    }
+                                    //...
                                 }
                             }
                         }
@@ -74,7 +67,7 @@
             }
         }
     }
-   ```
+```
 
 #### Logout
    ``` 
