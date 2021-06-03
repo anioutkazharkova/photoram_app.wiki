@@ -32,6 +32,7 @@ func loadPosts(completion: @escaping([PostItem])->Void) {
 ```
 
 #### Listen to changes
+```
 func startListenToPosts(completion: @escaping([PostItem])->Void) {
     let collection = Firestore.firestore().collection("posts")
     listener =  collection.order(by: "timeStamp",  descending: true)
