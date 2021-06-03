@@ -82,3 +82,10 @@ func startListenToPosts(completion: @escaping([PostItem])->Void) {
         }
 }
 ```
+
+#### Stop listening
+```
+func stopListenToPosts() {
+    listener?.remove()
+}
+```
