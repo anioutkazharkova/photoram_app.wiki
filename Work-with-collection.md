@@ -1,5 +1,5 @@
 #### Create item in collection
-
+```
 func publishPost(item: PostItem, completion: @escaping(Result<Bool, Error>)->Void) {
     guard let user = userStorage?.getUser() else {
         return
