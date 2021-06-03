@@ -139,7 +139,7 @@ service cloud.firestore {
 }
 ```
 
-### With delete
+#### With delete
 
 ```
 rules_version = '2';
