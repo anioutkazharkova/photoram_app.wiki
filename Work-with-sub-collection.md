@@ -1,6 +1,5 @@
 #### Add item
 ```
-```
 func publishComment(item: CommentItem, completion: @escaping(Result<Bool, Error>)->Void) {
     
     let collection = Firestore.firestore().collection("posts").document(item.postId).collection("comments")
