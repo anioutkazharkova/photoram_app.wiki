@@ -33,7 +33,7 @@ service cloud.firestore {
   }
 }
 ```
-### Only author edit
+#### Only author edit
 ```
 rules_version = '2';
 service cloud.firestore {
@@ -56,7 +56,7 @@ service cloud.firestore {
 }
 ```
 
-### Only author edit. Likes for other
+#### Only author edit. Likes for other
 ```
 rules_version = '2';
 service cloud.firestore {
@@ -79,7 +79,7 @@ service cloud.firestore {
   }
 }
 ```
-### Only author edit. Likes for other. Comments
+#### Only author edit. Likes for other. Comments
 ```
 rules_version = '2';
 service cloud.firestore {
@@ -108,7 +108,7 @@ service cloud.firestore {
 }
 ```
 
-### With user
+#### With user
 ```
 rules_version = '2';
 service cloud.firestore {
